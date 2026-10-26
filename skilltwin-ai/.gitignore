@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Build output
+.next/
+out/
+dist/
+build/
+
+# Environment / secrets
+.env
+.env.local
+.env.production
+
+# Local databases + uploaded files
+*.db
+*.sqlite3
+storage/
+backend/storage/
+
+# Tooling artifacts
+tsconfig.tsbuildinfo
+.pytest_cache/
+.eslintcache
+
+# Local dev launcher output
+.dev-logs/

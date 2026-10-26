@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+.venv
+.env*
+skilltwin.db
+storage
+.pytest_cache
+.git
+Dockerfile
+.dockerignore

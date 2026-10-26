@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 224 38% 6%;
+    --foreground: 220 30% 96%;
+    --card: 224 34% 9%;
+    --card-foreground: 220 30% 96%;
+    --primary: 262 83% 66%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 226 30% 16%;
+    --secondary-foreground: 220 30% 96%;
+    --muted: 226 26% 15%;
+    --muted-foreground: 220 14% 66%;
+    --accent: 265 60% 22%;
+    --accent-foreground: 220 30% 96%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 226 24% 20%;
+    --input: 226 24% 20%;
+    --ring: 262 83% 66%;
+    --radius: 0.85rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    background-image:
+      radial-gradient(60rem 60rem at 80% -10%, hsl(265 70% 22% / 0.35), transparent 60%),
+      radial-gradient(50rem 50rem at -10% 10%, hsl(250 70% 20% / 0.28), transparent 55%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4 {
+    @apply tracking-tight;
+  }
+}
+
+@layer components {
+  .gradient-text {
+    @apply bg-gradient-to-r from-violet-300 via-purple-300 to-fuchsia-300 bg-clip-text text-transparent;
+  }
+  .card-surface {
+    @apply rounded-xl border border-border/70 bg-card/70 backdrop-blur-sm shadow-sm;
+  }
+}
